@@ -1,0 +1,41 @@
+# calculator project
+
+print("SIMPLE CALCULATOR")
+
+n1 = float(input("Enter first number: "))
+n2 = float(input("Enter second number: "))
+
+while True:
+
+    print("\nChoose an Operation")
+    print("1. Addition")
+    print("2. Subtraction")
+    print("3. Multiplication")
+    print("4. Division")
+    print("5. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        print("Result =", n1 + n2)
+
+    elif choice == "2":
+        print("Result =", n1 - n2)
+
+    elif choice == "3":
+        print("Result =", n1 * n2)
+
+    elif choice == "4":
+
+        if n2 == 0:
+            print("Division by zero is not allowed")
+
+        else:
+            print("Result =", n1 / n2)
+
+    elif choice == "5":
+        print("Thank You For Using Calculator")
+        break
+
+    else:
+        print("Invalid Choice")
